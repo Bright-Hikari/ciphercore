@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.db
+uploads/
+instance/
+.env
+*.enc
+data_uji/
+hasil/
+.ipynb_checkpoints/
